@@ -1,0 +1,206 @@
+/* Definição de variáveis de cores para facilitar o tema claro e escuro */
+:root {
+    --cor-fundo: #f4f6f9;
+    --cor-superficie: #ffffff;
+    --cor-texto: #222222;
+    --cor-primaria: #004a8d;
+    --cor-primaria-hover: #003366;
+    --cor-borda: #dcdcdc;
+}
+
+/* Classe aplicada via JavaScript quando o tema escuro é ativado */
+body.tema-escuro {
+    --cor-fundo: #121212;
+    --cor-superficie: #1e1e1e;
+    --cor-texto: #f1f1f1;
+    --cor-primaria: #4da3ff;
+    --cor-primaria-hover: #80bdff;
+    --cor-borda: #333333;
+}
+
+/* Reset básico e rolagem suave ao clicar nos links do menu */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilização do menu fixo no topo */
+.topo {
+    position: sticky;
+    top: 0;
+    background-color: var(--cor-superficie);
+    border-bottom: 2px solid var(--cor-primaria);
+    z-index: 1000;
+    padding: 15px 20px;
+}
+
+.menu-navegacao {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--cor-primaria);
+}
+
+.lista-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.lista-links a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-weight: bold;
+}
+
+.lista-links a:hover {
+    color: var(--cor-primaria);
+}
+
+#btn-tema {
+    padding: 6px 12px;
+    border: 1px solid var(--cor-primaria);
+    background: transparent;
+    color: var(--cor-primaria);
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Container principal e seções */
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.secao {
+    background-color: var(--cor-superficie);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+    scroll-margin-top: 80px; /* Evita que o menu fixo cubra o título ao rolar */
+}
+
+.secao h1 {
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--cor-borda);
+    padding-bottom: 8px;
+}
+
+.secao p {
+    margin-bottom: 12px;
+}
+
+/* Cards de Formação e Portfólio */
+.card {
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 4px solid var(--cor-primaria);
+    background-color: var(--cor-fundo);
+    border-radius: 4px;
+}
+
+.card ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.btn-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--cor-primaria);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Formulário de Contato */
+.campo-grupo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-grupo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    padding: 10px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-size: 1rem;
+}
+
+.btn-enviar {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: var(--cor-primaria-hover);
+}
+
+/* Mensagens de retorno do JavaScript */
+.feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+.feedback.sucesso {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.feedback.erro {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--cor-borda);
+}
